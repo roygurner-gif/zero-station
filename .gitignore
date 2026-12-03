@@ -3,3 +3,7 @@ __pycache__/
 .zero-station/
 audit_chain.json
 .env
+.venv/
+*.egg-info/
+build/
+dist/

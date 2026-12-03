@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zero-station"
+dynamic = ["version"]
+description = "Ephemeral VM orchestrator for Apple Silicon. Spin up, use, destroy."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["fastapi>=0.100", "uvicorn>=0.23"]
+keywords = ["tart", "vm", "apple-silicon", "ephemeral", "homelab", "mac-mini"]
+classifiers = [
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Emulators",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "httpx"]
+
+[project.urls]
+Homepage = "https://github.com/roygurner-gif/zero-station"
+
+[project.scripts]
+zs = "zero_station:main"
+zero-station = "zero_station:main"
+
+[tool.setuptools]
+py-modules = ["zero_station"]
+
+[tool.setuptools.dynamic]
+version = { attr = "zero_station.__version__" }
