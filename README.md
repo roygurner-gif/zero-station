@@ -130,4 +130,4 @@ MIT
 
 ## Author
 
-Roy Gurner — [roygurner.com](https://roygurner.com)
+Roy Gurner
