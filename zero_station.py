@@ -29,7 +29,7 @@ from dataclasses import asdict, dataclass
 from datetime import datetime, timedelta, timezone
 from typing import Dict, List, Optional
 
-__version__ = "1.1"
+__version__ = "1.2"
 
 # --- Config ---
 HOST = os.environ.get("ZS_HOST", "127.0.0.1")
@@ -38,7 +38,7 @@ TOKEN = os.environ.get("ZS_TOKEN", "")
 DATA_DIR = os.environ.get("ZS_DATA_DIR", os.path.expanduser("~/.zero-station"))
 TART = os.environ.get("ZS_TART_PATH", "/opt/homebrew/bin/tart")
 LINUX_IMAGE = os.environ.get("ZS_LINUX_IMAGE", "ghcr.io/cirruslabs/ubuntu:latest")
-MACOS_IMAGE = os.environ.get("ZS_MACOS_IMAGE", "ghcr.io/cirruslabs/macos-sequoia-base:latest")
+MACOS_IMAGE = os.environ.get("ZS_MACOS_IMAGE", "ghcr.io/cirruslabs/macos-golden-gate-base:latest")
 MAX_VMS = int(os.environ.get("ZS_MAX_VMS", 10))
 DEFAULT_TTL_MIN = int(os.environ.get("ZS_DEFAULT_TTL", 240))
 MAX_TTL_MIN = int(os.environ.get("ZS_MAX_TTL", 7 * 24 * 60))

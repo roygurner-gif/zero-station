@@ -47,7 +47,7 @@ zs audit [--verify]
 | `web-server` | Linux | 2 GB | 2 | shared |
 | `build-agent` | Linux | 8 GB | 6 | shared |
 | `sandbox` | Linux | 2 GB | 2 | softnet |
-| `macos` | macOS | 8 GB | 4 | shared |
+| `macos` | macOS 27 Golden Gate | 8 GB | 4 | shared |
 
 Edit `VM_TEMPLATES` in `zero_station.py` to add your own. Each template picks an image, memory (in MB), CPUs, and a network mode.
 
@@ -108,7 +108,7 @@ It's a hash chain, not a blockchain. Someone with write access could rewrite the
 | `ZS_DATA_DIR` | `~/.zero-station` | Audit log, sessions, VM logs |
 | `ZS_TART_PATH` | `/opt/homebrew/bin/tart` | Tart binary |
 | `ZS_LINUX_IMAGE` | `ghcr.io/cirruslabs/ubuntu:latest` | Linux base image |
-| `ZS_MACOS_IMAGE` | `ghcr.io/cirruslabs/macos-sequoia-base:latest` | macOS base image |
+| `ZS_MACOS_IMAGE` | `ghcr.io/cirruslabs/macos-golden-gate-base:latest` | macOS base image |
 | `ZS_MAX_VMS` | `10` | Max concurrent VMs |
 | `ZS_DEFAULT_TTL` | `240` | Default TTL, minutes |
 | `ZS_MAX_TTL` | `10080` | Max TTL, minutes |
