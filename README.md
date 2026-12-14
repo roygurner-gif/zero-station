@@ -123,6 +123,7 @@ It's a hash chain, not a blockchain. Someone with write access could rewrite the
 ## Pairs well with
 
 - [Cloxy](https://github.com/roygurner-gif/cloxy): memory and web access for the AI agents you run in these VMs
+- [DefendR](https://github.com/roygurner-gif/defendr): SIEM + red team toolkit; spin up throwaway target VMs here and watch the attacks land on the dashboard (`pip install defendr`)
 
 ## License
 
